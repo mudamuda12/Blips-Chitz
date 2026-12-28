@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Schmeckles</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0b0e0d;
+      color: #e4e9e6;
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #121715;
+      border: 1px solid #1f2e26;
+      border-top: 3px solid #39ff14;
+      border-radius: 12px;
+      padding: 32px 28px;
+    }
+    nav {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #1f2e26;
+      font-size: 0.92rem;
+    }
+    nav a {
+      color: #8fa398;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a.active, nav a:hover { color: #39ff14; }
+    h1 {
+      font-size: 1.85rem;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+    .updated {
+      font-size: 0.9rem;
+      color: #8fa398;
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 1.12rem;
+      color: #7dff63;
+      margin: 22px 0 8px;
+    }
+    p, li { color: #d3dcd6; font-size: 0.96rem; }
+    ul { margin: 8px 0 8px 20px; }
+    li { margin-bottom: 6px; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid #1f2e26;
+      font-size: 0.85rem;
+      color: #73877b;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav>
+      <a href="tos.html">Terms of Service</a>
+      <a href="privacy.html" class="active">Privacy Policy</a>
+    </nav>
+
+    <h1>Privacy Policy — Schmeckles</h1>
+    <p class="updated">Effective Date: December 28, 2026</p>
+
+    <h2>1. Information We Collect</h2>
+    <p>To operate its features, Schmeckles may store the following limited data:</p>
+    <ul>
+      <li>Discord User IDs and Guild (Server) IDs.</li>
+      <li>User-configured preferences (reminder toggles, ping settings, auto-delete timer duration, gem reminder settings, and custom embed settings).</li>
+      <li>Grinding activity counts and server statistics (such as Hunt, Battle, and Pray/Bless totals).</li>
+      <li>Virtual economy progress, access keys, or redeem code usage records.</li>
+    </ul>
+    <p>Schmeckles does <strong>not</strong> collect passwords, payment information, private email addresses, or store full private message histories.</p>
+
+    <h2>2. How We Use Information</h2>
+    <p>Stored data is used strictly to provide bot functionality—sending cooldown reminders, displaying grinding stats, remembering user settings, and running mini-games. We do not sell, rent, or share user data with third parties.</p>
+
+    <h2>3. Data Storage &amp; Retention</h2>
+    <p>Data is stored securely on the Bot's host server only for as long as needed to deliver the service and maintain leaderboards or user preferences.</p>
+
+    <h2>4. Data Removal Requests</h2>
+    <p>Users or server administrators may request deletion of their stored data at any time by contacting the developer using the details below. Upon reasonable verification, the requested data will be deleted.</p>
+
+    <h2>5. Updates to This Policy</h2>
+    <p>This Privacy Policy may be updated as bot features evolve. Continued use of the Bot after changes indicates acceptance of the revised policy.</p>
+
+    <h2>6. Contact</h2>
+    <p>For privacy inquiries or data removal requests, contact the developer via email at <strong>[EMAIL_KAMU]</strong> or Discord at <strong>[USERNAME_DISCORD_KAMU]</strong>.</p>
+
+    <footer>Schmeckles Discord Bot • Legal Documentation</footer>
+  </main>
+</body>
+</html>
